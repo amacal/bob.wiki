@@ -1,5 +1,29 @@
 # What is NuGet?
 
+# Install
+
+* **Install NUnit.Runners package**
+```csharp
+private ITask Restore()
+{
+    return NuGet.Install(parameters =>
+    {
+        parameters.Package = NuGet.Repository.Get("NUnit.Runners");
+    });
+}
+```
+
+* **Install NUnit.Runners package into .\build\packages directory**
+```csharp
+private ITask Restore()
+{
+    return NuGet.Install(parameters =>
+    {
+        parameters.Package = NuGet.Repository.Get("NUnit.Runners");
+        parameters.Output = FileSystem.Directories.Relative("build\\packages");
+    });
+}
+```
 # Restore
 
 * **Restore all packages**
