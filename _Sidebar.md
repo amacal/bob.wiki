@@ -1,5 +1,8 @@
 ## Tasks
 
+* [[MsBuild]]
+  - [MsBuild.Compile] (/amacal/bob/wiki/msbuild#compile)
+
 * [[NuGet]]
   - [NuGet.Install] (/amacal/bob/wiki/nuget#install)
   - [NuGet.Pack] (/amacal/bob/wiki/nuget#pack)
