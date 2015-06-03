@@ -27,7 +27,7 @@ private IEnumerable<ITask> Restore()
 {
     foreach (var solution in FileSystem.Files.Match("*.sln"))
     {
-        yield NuGet.Restore(parameters =>
+        yield return NuGet.Restore(parameters =>
         {
             parameters.Solution = solution;
         });
