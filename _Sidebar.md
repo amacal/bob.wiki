@@ -1,5 +1,8 @@
 ## Tasks
 
+* [[ILRepack]]
+  - [ILRepack.Merge] (/amacal/bob/wiki/ilrepack#merge)
+
 * [[MsBuild]]
   - [MsBuild.Compile] (/amacal/bob/wiki/msbuild#compile)
 
