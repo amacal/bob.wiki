@@ -76,7 +76,6 @@ private ITask Restore()
     return NuGet.Restore(parameters =>
     {
         parameters.Path = NuGet.Path.Online();
-        ...
     });
 }
 ```
