@@ -6,7 +6,7 @@
 ```csharp
 private ITask Restore()
 {
-    NuGet.Restore();
+    return NuGet.Restore();
 }
 ```
 
@@ -14,7 +14,7 @@ private ITask Restore()
 ```csharp
 private ITask Restore()
 {
-    NuGet.Restore(parameters =>
+    return NuGet.Restore(parameters =>
     {
         parameters.Solution = FileSystem.Files.Match("*.sln");
     });
@@ -23,11 +23,11 @@ private ITask Restore()
 
 * **Restore all packages in the solution**
 ```csharp
-private ITask Restore()
+private IEnumerable<ITask> Restore()
 {
     foreach (var solution in FileSystem.Files.Match("*.sln"))
     {
-        NuGet.Restore(parameters =>
+        yield NuGet.Restore(parameters =>
         {
             parameters.Solution = solution;
         });
@@ -39,7 +39,7 @@ private ITask Restore()
 ```csharp
 private ITask Restore()
 {
-    NuGet.Restore(parameters =>
+    return NuGet.Restore(parameters =>
     {
         parameters.Path = NuGet.Path.Online();
     });
