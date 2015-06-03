@@ -8,3 +8,6 @@
   - [NuGet.Pack] (/amacal/bob/wiki/nuget#pack)
   - [NuGet.Path] (/amacal/bob/wiki/nuget#path)
   - [NuGet.Restore] (/amacal/bob/wiki/nuget#restore)
+
+* [[NUnit]]
+  - [NUnit.Execute] (/amacal/bob/wiki/nunit#execute)
