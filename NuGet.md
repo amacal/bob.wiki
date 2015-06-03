@@ -56,6 +56,31 @@ private ITask Pack()
     });
 }
 ```
+# Path
+
+* **Look for nuget.exe in default search path**
+```csharp
+private ITask Restore()
+{
+    return NuGet.Restore(parameters =>
+    {
+        parameters.Path = NuGet.Path.Default();
+    });
+}
+```
+
+* **Look for nuget.exe at http:\\nuget.org\nuget.exe and download it**
+```csharp
+private ITask Restore()
+{
+    return NuGet.Restore(parameters =>
+    {
+        parameters.Path = NuGet.Path.Online();
+        ...
+    });
+}
+```
+
 # Restore
 
 * **Restore all packages**
@@ -88,16 +113,5 @@ private IEnumerable<ITask> Restore()
             parameters.Solution = solution;
         });
     }
-}
-```
-
-* **Restore all packages using downloaded version of the NuGet.exe**
-```csharp
-private ITask Restore()
-{
-    return NuGet.Restore(parameters =>
-    {
-        parameters.Path = NuGet.Path.Online();
-    });
 }
 ```
